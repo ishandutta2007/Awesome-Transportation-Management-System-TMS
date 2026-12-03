@@ -75,73 +75,73 @@ The global Transportation Management System (TMS) market is valued at approximat
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo (Inventory, Fleet & Delivery Suite)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Inventory, Fleet & Delivery Suite)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP offering shipping carrier integrations, delivery method rules, vehicle fleet management, and multi-warehouse logistics routing.
 
-- **[ERPNext (Stock & Fleet Management)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Stock & Fleet Management)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP supporting delivery trips, vehicle logs, driver assignments, shipment tracking, and landed-cost freight allocation.
 
-- **[Google OR-Tools](https://github.com/google/or-tools)** [![GitHub stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+- **[Google OR-Tools](https://github.com/google/or-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
   Industry-standard open-source operations research suite widely used to solve vehicle routing, freight load planning, and multi-stop dispatch optimization.
 
-- **[OSRM (Open Source Routing Machine)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
+- **[OSRM (Open Source Routing Machine)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub_Stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
   Ultra-fast C++ routing engine designed for OpenStreetMap data, providing shortest paths, distance matrices, and turn-by-turn navigation for logistics platforms.
 
-- **[Traccar](https://github.com/traccar/traccar)** [![GitHub stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
+- **[Traccar](https://github.com/traccar/traccar)** [![GitHub_Stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
   Leading open-source GPS tracking system supporting 2,000+ hardware protocols and mobile apps for real-time fleet location, geofencing, and trip reporting.
 
-- **[InvenTree](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   Open-source inventory and warehouse stock management system with shipment tracking, supplier management, and part-level logistics workflows.
 
-- **[GraphHopper](https://github.com/graphhopper/graphhopper)** [![GitHub stars](https://img.shields.io/github/stars/graphhopper/graphhopper?style=social&color=white)](https://github.com/graphhopper/graphhopper/stargazers)  
+- **[GraphHopper](https://github.com/graphhopper/graphhopper)** [![GitHub_Stars](https://img.shields.io/github/stars/graphhopper/graphhopper?style=social&color=white)](https://github.com/graphhopper/graphhopper/stargazers)  
   Fast, memory-efficient open-source routing engine and route optimization server with customizable vehicle profiles and matrix APIs.
 
-- **[Valhalla](https://github.com/valhalla/valhalla)** [![GitHub stars](https://img.shields.io/github/stars/valhalla/valhalla?style=social&color=white)](https://github.com/valhalla/valhalla/stargazers)  
+- **[Valhalla](https://github.com/valhalla/valhalla)** [![GitHub_Stars](https://img.shields.io/github/stars/valhalla/valhalla?style=social&color=white)](https://github.com/valhalla/valhalla/stargazers)  
   Open-source routing engine supporting OpenStreetMap with truck-specific profiles (height, weight, axle load, hazmat restrictions) and multimodal transit.
 
-- **[Fleetbase](https://github.com/fleetbase/fleetbase)** [![GitHub stars](https://img.shields.io/github/stars/fleetbase/fleetbase?style=social&color=white)](https://github.com/fleetbase/fleetbase/stargazers)  
+- **[Fleetbase](https://github.com/fleetbase/fleetbase)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetbase/fleetbase?style=social&color=white)](https://github.com/fleetbase/fleetbase/stargazers)  
   Modular open-source logistics and supply chain operating system providing fleet dispatch, order management, route optimization, and driver tracking APIs.
 
-- **[Nominatim](https://github.com/osm-search/Nominatim)** [![GitHub stars](https://img.shields.io/github/stars/osm-search/Nominatim?style=social&color=white)](https://github.com/osm-search/Nominatim/stargazers)  
+- **[Nominatim](https://github.com/osm-search/Nominatim)** [![GitHub_Stars](https://img.shields.io/github/stars/osm-search/Nominatim?style=social&color=white)](https://github.com/osm-search/Nominatim/stargazers)  
   Open-source geocoding and reverse-geocoding engine for OpenStreetMap data used to convert shipping addresses into routable coordinates.
 
-- **[Pelias](https://github.com/pelias/pelias)** [![GitHub stars](https://img.shields.io/github/stars/pelias/pelias?style=social&color=white)](https://github.com/pelias/pelias/stargazers)  
+- **[Pelias](https://github.com/pelias/pelias)** [![GitHub_Stars](https://img.shields.io/github/stars/pelias/pelias?style=social&color=white)](https://github.com/pelias/pelias/stargazers)  
   Modular, open-source geocoder built on Elasticsearch for high-throughput address validation, reverse geocoding, and warehouse/stop coordinate resolution.
 
-- **[OpenStreetMap (OSM) Ecosystem](https://github.com/openstreetmap/openstreetmap-website)** [![GitHub stars](https://img.shields.io/github/stars/openstreetmap/openstreetmap-website?style=social&color=white)](https://github.com/openstreetmap/openstreetmap-website/stargazers)  
+- **[OpenStreetMap (OSM) Ecosystem](https://github.com/openstreetmap/openstreetmap-website)** [![GitHub_Stars](https://img.shields.io/github/stars/openstreetmap/openstreetmap-website?style=social&color=white)](https://github.com/openstreetmap/openstreetmap-website/stargazers)  
   Collaborative open geographic database powering commercial and open-source TMS routing, geocoding, road restrictions, and fleet mapping worldwide.
 
-- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
+- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub_Stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
   Open-source multimodal trip planning and network analysis engine useful for scheduled transit, feeder logistics, and regional hub routing.
 
-- **[OpenRouteService](https://github.com/GIScience/openrouteservice)** [![GitHub stars](https://img.shields.io/github/stars/GIScience/openrouteservice?style=social&color=white)](https://github.com/GIScience/openrouteservice/stargazers)  
+- **[OpenRouteService](https://github.com/GIScience/openrouteservice)** [![GitHub_Stars](https://img.shields.io/github/stars/GIScience/openrouteservice?style=social&color=white)](https://github.com/GIScience/openrouteservice/stargazers)  
   Open-source geospatial routing engine built on OpenStreetMap offering heavy-goods vehicle (HGV) routing, isochrones, and matrix calculations.
 
-- **[VROOM (Vehicle Routing Open-source Optimization Machine)](https://github.com/VROOM-Project/vroom)** [![GitHub stars](https://img.shields.io/github/stars/VROOM-Project/vroom?style=social&color=white)](https://github.com/VROOM-Project/vroom/stargazers)  
+- **[VROOM (Vehicle Routing Open-source Optimization Machine)](https://github.com/VROOM-Project/vroom)** [![GitHub_Stars](https://img.shields.io/github/stars/VROOM-Project/vroom?style=social&color=white)](https://github.com/VROOM-Project/vroom/stargazers)  
   High-performance open-source optimization engine written in C++ for solving complex Vehicle Routing Problems (VRP) with time windows and capacity constraints.
 
-- **[Timefold Solver (formerly OptaPlanner)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
+- **[Timefold Solver (formerly OptaPlanner)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
   Open-source AI constraint solver in Java/Python specialized in vehicle routing, fleet scheduling, driver shift assignment, and load optimization.
 
-- **[jsprit](https://github.com/graphhopper/jsprit)** [![GitHub stars](https://img.shields.io/github/stars/graphhopper/jsprit?style=social&color=white)](https://github.com/graphhopper/jsprit/stargazers)  
+- **[jsprit](https://github.com/graphhopper/jsprit)** [![GitHub_Stars](https://img.shields.io/github/stars/graphhopper/jsprit?style=social&color=white)](https://github.com/graphhopper/jsprit/stargazers)  
   Lightweight open-source Java toolkit for solving rich Traveling Salesman (TSP) and Vehicle Routing Problems (VRP) with pickup, delivery, and fleet constraints.
 
-- **[OwnTracks Recorder](https://github.com/owntracks/recorder)** [![GitHub stars](https://img.shields.io/github/stars/owntracks/recorder?style=social&color=white)](https://github.com/owntracks/recorder/stargazers)  
+- **[OwnTracks Recorder](https://github.com/owntracks/recorder)** [![GitHub_Stars](https://img.shields.io/github/stars/owntracks/recorder?style=social&color=white)](https://github.com/owntracks/recorder/stargazers)  
   Open-source location tracking and fleet telemetry recorder for private self-hosted GPS logging and route history.
 
-- **[OpenBoxes](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   Open-source supply chain, inventory, and shipment tracking system built to manage warehouse-to-destination stock movements and transport manifests.
 
-- **[Karrio](https://github.com/karrioapi/karrio)** [![GitHub stars](https://img.shields.io/github/stars/karrioapi/karrio?style=social&color=white)](https://github.com/karrioapi/karrio/stargazers)  
+- **[Karrio](https://github.com/karrioapi/karrio)** [![GitHub_Stars](https://img.shields.io/github/stars/karrioapi/karrio?style=social&color=white)](https://github.com/karrioapi/karrio/stargazers)  
   Open-source multi-carrier shipping API platform providing unified label generation, rate shopping, and parcel/freight tracking across global carriers.
 
-- **[PyVRP](https://github.com/PyVRP/PyVRP)** [![GitHub stars](https://img.shields.io/github/stars/PyVRP/PyVRP?style=social&color=white)](https://github.com/PyVRP/PyVRP/stargazers)  
+- **[PyVRP](https://github.com/PyVRP/PyVRP)** [![GitHub_Stars](https://img.shields.io/github/stars/PyVRP/PyVRP?style=social&color=white)](https://github.com/PyVRP/PyVRP/stargazers)  
   High-performance open-source Vehicle Routing Problem (VRP) solver in Python/C++ for modern fleet dispatch and route optimization.
 
-- **[openTCS](https://github.com/openTCS/opentcs)** [![GitHub stars](https://img.shields.io/github/stars/openTCS/opentcs?style=social&color=white)](https://github.com/openTCS/opentcs/stargazers)  
+- **[openTCS](https://github.com/openTCS/opentcs)** [![GitHub_Stars](https://img.shields.io/github/stars/openTCS/opentcs?style=social&color=white)](https://github.com/openTCS/opentcs/stargazers)  
   Platform-independent open-source Transportation Control System for coordinating Automated Guided Vehicles (AGVs) and internal yard/warehouse transport fleets.
 
-- **[routingpy](https://github.com/gis-ops/routing-py)** [![GitHub stars](https://img.shields.io/github/stars/gis-ops/routing-py?style=social&color=white)](https://github.com/gis-ops/routing-py/stargazers)  
+- **[routingpy](https://github.com/gis-ops/routing-py)** [![GitHub_Stars](https://img.shields.io/github/stars/gis-ops/routing-py?style=social&color=white)](https://github.com/gis-ops/routing-py/stargazers)  
   Unified Python client for multiple open-source routing engines including OSRM, Valhalla, GraphHopper, and OpenRouteService.
 
 
